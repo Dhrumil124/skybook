@@ -1,0 +1,15 @@
+{
+  "name": "skybook",
+  "version": "1.0.0",
+  "description": "SkyBook – Smart Flight Booking & Management System",
+  "scripts": {
+    "install-all": "npm install && cd server && npm install && cd ../client && npm install",
+    "seed": "cd server && npm run seed",
+    "dev-server": "cd server && npm run dev",
+    "dev-client": "cd client && npm start",
+    "start": "cd server && npm start"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.0"
+  }
+}
