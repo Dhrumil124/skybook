@@ -135,7 +135,7 @@ const SearchForm = ({ compact = false, initialValues = {} }) => {
             transition: 'all 0.2s',
           }}>
             <i className="fas fa-search"></i>
-            Search Flights
+            Search Bus
           </button>
         </div>
 
